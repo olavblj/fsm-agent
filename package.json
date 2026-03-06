@@ -1,0 +1,19 @@
+{
+  "name": "fsm-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Creating, testing, validating agentic state machines that manipulate common resources",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "test": "turbo test"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "turbo": "^2.8.14",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "pnpm@10.13.1"
+}
